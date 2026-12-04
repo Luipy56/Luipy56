@@ -1,5 +1,7 @@
 # Hi, I'm Yoel (Luipy)
 
+[Website](https://ldeluipy.es)
+
 DevOps, systems and software engineer at [AMVARA](https://amvara.de). Based in Badalona, Catalonia.
 
 I run Linux infrastructure and self-hosted services, build web apps, and write automation. That includes Discord bots and AI agents when they actually save time. I pick tools for the job and try to leave systems I can still follow when something breaks months later.
